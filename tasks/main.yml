@@ -1,0 +1,25 @@
+- name: Install snapd and snap packages (Debian only)
+  when: ansible_os_family == "Debian"
+  block:
+    - name: Ensure snapd is installed
+      ansible.builtin.apt:
+        name: snapd
+        state: present
+        update_cache: true
+
+    - name: Ensure snapd socket is started
+      ansible.builtin.systemd:
+        name: snapd.socket
+        state: started
+        enabled: true
+
+    - name: Wait for snap binary to appear
+      ansible.builtin.wait_for:
+        path: /usr/bin/snap
+        timeout: 30
+
+    - name: Install snap packages
+      community.general.snap:
+        name: "{{ item }}"
+        state: present
+      loop: "{{ snap_packages }}"

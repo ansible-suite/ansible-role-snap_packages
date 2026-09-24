@@ -1,0 +1,22 @@
+---
+galaxy_info:
+  author: ansible-suite
+  description: Install Snap packages on Debian-based systems
+  license: MIT
+  min_ansible_version: '2.15'
+  platforms:
+    - name: Debian
+      versions:
+        - bookworm
+        - bullseye
+    - name: Ubuntu
+      versions:
+        - jammy
+        - noble
+  galaxy_tags:
+    - snap
+    - packages
+    - debian
+    - ubuntu
+
+dependencies: []
