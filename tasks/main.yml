@@ -1,5 +1,5 @@
 - name: Install snapd and snap packages (Debian only)
-  when: ansible_os_family == "Debian"
+  when: ansible_facts["os_family"] == "Debian"
   block:
     - name: Ensure snapd is installed
       ansible.builtin.apt:

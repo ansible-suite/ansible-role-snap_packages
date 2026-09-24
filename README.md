@@ -25,7 +25,7 @@ snap_packages:
 - name: Install Snap packages
   hosts: workstations
   roles:
-    - role: snap_packages
+    - role: ansible-suite.snap_packages
       vars:
         snap_packages:
           - code
