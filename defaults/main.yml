@@ -1,1 +1,9 @@
+---
+
+## Default variables
+
+#### snap_packages [[[
+# **List**. Names of the Snap packages to install.
+# Default value:
 snap_packages: []
+# ]]]

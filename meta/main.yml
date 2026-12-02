@@ -1,5 +1,7 @@
 ---
 galaxy_info:
+  role_name: snap_packages
+  namespace: ansible-suite
   author: ansible-suite
   description: Install Snap packages on Debian-based systems
   license: MIT
