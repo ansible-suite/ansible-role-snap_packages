@@ -35,8 +35,8 @@ classic confinement (for example `code`) are not supported.
 - `become` privileges
 - the `community.general` collection for the `snap` module
 
-The collection is listed in `meta/requirements.yml`. Installing the role does
-not install it, so add it to your `requirements.yml` or install it separately:
+Installing the role does not install the collection, so add it to your
+`requirements.yml` or install it separately:
 
 ```bash
 ansible-galaxy collection install community.general
